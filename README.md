@@ -110,39 +110,6 @@ Namun, secara parsial kedua variabel belum menunjukkan pengaruh yang signifikan 
 
 Nilai R Square sebesar 0,1952 menunjukkan bahwa model mampu menjelaskan 19,52% variasi volume sampah plastik, sedangkan sisanya dipengaruhi oleh faktor lain di luar model penelitian.
 
-## 📂 Struktur Repository
-
-```text
-├── README.md
-├── Analisis Software.ipynb
-├── Formulir Survey
-├── Laporan Proyek.pdf
-└── Video Edukasi
-```
-
-Keterangan:
-- `README.md` : Dokumentasi dan penjelasan proyek.
-- `Analisis Software.ipynb` : Notebook yang berisi proses pengolahan data, pengujian asumsi klasik, analisis regresi, pengujian hipotesis, dan visualisasi.
-- `Formulir Survey` : Instrumen pengumpulan data responden.
-- `Laporan Proyek.pdf` : Laporan lengkap hasil penelitian.
-- `Video Edukasi` : Video edukasi yang menjadi bagian dari luaran proyek.
-
-## 👥 Anggota Kelompok
-
-**Kelompok 11 – Statistika Inferensial**
-
-1. Maria Agatha Metri Tetra jati (24031554189)
-2. Nadia Zahra Yuvina (24031554192)
-3. Frendy Zahril Ramadhani (24031554187)
-
-**Program Studi S1 Sains Data**  
-Fakultas Matematika dan Ilmu Pengetahuan Alam  
-Universitas Negeri Surabaya
-
-### Dosen Pengampu
-
-- Dinda Galuh Gumita, M.Stat.
-- Moh. Khoridatul Huda, S.Pd., M.Si., Ph.D.
 
 ## 💡 Saran Pengembangan
 
@@ -150,6 +117,3 @@ Untuk penelitian selanjutnya, disarankan menambah jumlah responden serta mempert
 
 Selain itu, masyarakat diharapkan lebih bijak dalam melakukan belanja online dengan memilih kemasan ramah lingkungan (*eco-friendly packaging*) untuk mengurangi timbulan sampah plastik rumah tangga.
 
----
-
-**© 2025 Kelompok 11 – Statistika Inferensial | S1 Sains Data, Universitas Negeri Surabaya**
